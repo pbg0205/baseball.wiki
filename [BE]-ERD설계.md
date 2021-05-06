@@ -2,4 +2,4 @@
 
 <br>
 
-![야구게임](https://www.notion.so/DB-1-ff38c4f3f1774e15a96c1dbf6c9e3f83#76452fd76f254ff3810248f44a8545d4)
+![야구게임](https://www.notion.so/code-squad-270cfcf65ba94eae888c552f18c26c29#82ec6e4a33b142139b036166e8c61532)
