@@ -1,1 +1,1 @@
-![db설계](https://www.notion.so/code-squad-270cfcf65ba94eae888c552f18c26c29#82ec6e4a33b142139b036166e8c61532)
+![db설계](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/76ab7079-f3a6-40fb-b01a-2f3e28e9b06f/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210506%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210506T101928Z&X-Amz-Expires=86400&X-Amz-Signature=cba46b20937e2c0312ef76416633faad693ae0ff3783776c01750b5ce3851372&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
